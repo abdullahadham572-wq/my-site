@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adham Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+header{
+    padding:80px 20px;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+header h1{
+    font-size:42px;
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+header p{
+    font-size:18px;
+    color:#cbd5e1;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 28px;
+    background:#38bdf8;
+    color:#0f172a;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+    transform:scale(1.05);
+}
+
+section{
+    padding:50px 20px;
+}
+
+h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+}
+
+.skills{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.skill{
+    background:#1e293b;
+    padding:12px 22px;
+    border-radius:25px;
+    border:1px solid #38bdf8;
+    transition:0.3s;
+}
+
+.skill:hover{
+    background:#38bdf8;
+    color:#0f172a;
+    transform:scale(1.1);
+}
+
+.contact-box{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    display:inline-block;
+}
+
+footer{
+    padding:20px;
+    margin-top:40px;
+    background:#0f172a;
+    font-size:14px;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(-20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@media(max-width:600px){
+    header h1{
+        font-size:30px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>أدهم عبدالله</h1>
+    <p>مطور ويب متخصص في تصميم صفحات احترافية باستخدام HTML و CSS</p>
+    <a href="#contact" class="btn">تواصل معي</a>
+</header>
+
+<section>
+    <h2>مهاراتي</h2>
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Landing Pages</div>
+        <div class="skill">UI Design Basics</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>معلومات التواصل</h2>
+    <div class="contact-box">
+        <p>📧 adhamabdullah.967421@gamil.com</p>
+        <p>📱 +20 11 46569229 </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 جميع الحقوق محفوظة - أدهم عبدالله
+</footer>
+
+</body>
+</html>
